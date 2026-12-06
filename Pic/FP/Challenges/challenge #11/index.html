@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infinite Leaf | Y2K, Streetwear and Casual Clothing</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section id="header">
+      <a href="#"><img src="Pic/logo.png" class="logo" alt="" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li id="lg-bag">
+            <a href="cart.html"
+              ><i class="fa fa-cart-plus" aria-hidden="true"></i
+            ></a>
+          </li>
+          <a href="#" id="close"><i class="fas fa-times"></i></a>
+        </ul>
+      </div>
+      <div id="mobile">
+        <a href="cart.html"
+          ><i class="fa fa-cart-plus" aria-hidden="true"></i
+        ></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
+    </section>
+
+    <section id="Product" class="section-p1">
+      <h2>Feature Products</h2>
+      <p>Embrace the confidence Try Infinite Leaf</p>
+      <div class="pro-container">
+        <div class="pro">
+          <img src="Pic/FP/n1.jpg" alt="" />
+          <div class="des">
+            <span>Infinite Leaf</span>
+            <h5>Boxy shirt</h5>
+            <div class="star">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>200 Pesos</h4>
+          </div>
+          <a href="#" class="cart">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="20"
+              height="45"
+              fill="none"
+              stroke="#088178"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              ></path></svg
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="prodetails" class="section-p1">
+      <div class="single-pro-image">
+        <img src="Pic/FP/n1.jpg" width="100%" id="MainImg" alt="" />
+
+        <div class="small-img-group" id="smallImages">
+          <div class="small-img-col">
+            <img src="Pic/FP/n1.jpg" width="100%" class="small-img" alt="" />
+          </div>
+          <div class="small-img-col">
+            <img src="Pic/FP/n1b.jpg" width="100%" class="small-img" alt="" />
+          </div>
+          <div class="small-img-col">
+            <img src="Pic/FP/n1c.jpg" width="100%" class="small-img" alt="" />
+          </div>
+          <div class="small-img-col">
+            <img src="Pic/FP/n1d.jpg" width="100%" class="small-img" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div class="single-pro-details">
+        <h6 id="productCategory">Home / Shirt</h6>
+        <h4 id="productName">SreetWear Fashion</h4>
+        <div id="productPrice">200 Pesos</div>
+        <select id="colorSelect"></select>
+        <select id="sizeSelect"></select>
+        <input type="number" id="qtyInput" value="1" min="1" />
+        <button class="normal" id="addToCartBtn">Add To Cart</button>
+        <h4>Product Details</h4>
+        <span id="productDetails"> This gansta shit i lomebvfa </span>
+      </div>
+    </section>
+
+    <section id="pagination" class="section-p1">
+      <a href="#">1</a>
+      <a href="#">2</a>
+      <a href="#"><i class="fas fa-arrow-right"></i></a>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
